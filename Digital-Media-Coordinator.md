@@ -37,11 +37,11 @@ If you create a service that sends lots of data via email (e.g., a social media 
 ## cPanel
 
 Rochen (web host) uses cPanel to manage the CSaB website. This manages the CSaB WordPress database, emails, email forwarding, and so on. You probably won't use cPanel much. Here are some examples of when you will need cPanel (NB: text before the colon is what the service is called on cPanel):
-*Email Accounts: You want to create a new email address with the @commscience.org domain
-*Email Accounts: You want to check messages for an email account (e.g., get the recovery code for the CSaB Gmail account)
-*Forwarders: You want to have an email directed to the @commscience.org domain forwarded to other users (e.g., forward info@commscience.org to current officers)
-*Lets Encrypt SSL: You want to manage the website's SSL certificate. This is already configured and you don't need to do anything here unless it breaks since this is handled through the host (Richard)
-*Databases: You want to migrate the site to a web new host. Or, you need to recover the site from a backup. In both cases, it is probably a good idea to open a ticket through the web host, who can assist in this process.
+* Email Accounts: You want to create a new email address with the @commscience.org domain
+* Email Accounts: You want to check messages for an email account (e.g., get the recovery code for the CSaB Gmail account)
+* Forwarders: You want to have an email directed to the @commscience.org domain forwarded to other users (e.g., forward info@commscience.org to current officers)
+* Lets Encrypt SSL: You want to manage the website's SSL certificate. This is already configured and you don't need to do anything here unless it breaks since this is handled through the host (Richard)
+* Databases: You want to migrate the site to a web new host. Or, you need to recover the site from a backup. In both cases, it is probably a good idea to open a ticket through the web host, who can assist in this process.
 
 ## WordPress Theme and Plugins
 
@@ -51,14 +51,14 @@ The CSaB website uses the [Neve](https://themeisle.com/themes/neve/) theme for W
 
 
 Below is a brief list of the plugins and what they do:
-*Akismet Anti-Spam: As the name implies, this is an anti-spam plugin. It doesn't do too much right now given that comments are disabled, but if comments become enabled, Akismet is a GREAT tool.
-*Elementor: This is part of our WordPress theme. Without Elementor, the theme doesn't work
-*Google Analytics Dashboard for WP (GADWP): Shows basic website usage statistics. More details are available on [Google Analytics]*https://analytics.google.com/analytics/)
-*iframe: Helps with some visual styling, makes it possible to embed things like Juputer Notebooks into a web-page
-*Jetpack by WordPress.com: All in one-plugin. Includes the most basic features you need to run a website safely, securely, and efficiently
+* Akismet Anti-Spam: As the name implies, this is an anti-spam plugin. It doesn't do too much right now given that comments are disabled, but if comments become enabled, Akismet is a GREAT tool.
+* Elementor: This is part of our WordPress theme. Without Elementor, the theme doesn't work
+* Google Analytics Dashboard for WP (GADWP): Shows basic website usage statistics. More details are available on [Google Analytics]*https://analytics.google.com/analytics/)
+* iframe: Helps with some visual styling, makes it possible to embed things like Juputer Notebooks into a web-page
+* Jetpack by WordPress.com: All in one-plugin. Includes the most basic features you need to run a website safely, securely, and efficiently
 * Really Simple SSL: Manages the SSL certificate for the CSaB website
-*Sucuri Security - Auditing, Malware Scanner and Hardening: Helps prevent brute-force attacks (the site gets plenty). Sends email notifications when users login, or change settings. Helps detect if unwanted changes have been applied to the site, or if someone has hacked into the site
-*WP Database Backup: Daily backups of the WordPress database. These are sent to the CSaB Gmail account. You only really need this if you have to recover the site. It is also good practice to make a backup of the database before making major changes to the website
-*WP Responsive Recent Post Slider/Carousel: Manages the "news" section on the CSaB homepage
-*WP Super Cache: In the off chance that CSaB goes viral, this helps keep the site up during increased traffic loads
-*WP-Optimize - Clean, Compress, Cache: General housekeeping utility for the site. Clears old data from the database, can slightly increase site performance
+* Sucuri Security - Auditing, Malware Scanner and Hardening: Helps prevent brute-force attacks (the site gets plenty). Sends email notifications when users login, or change settings. Helps detect if unwanted changes have been applied to the site, or if someone has hacked into the site
+* WP Database Backup: Daily backups of the WordPress database. These are sent to the CSaB Gmail account. You only really need this if you have to recover the site. It is also good practice to make a backup of the database before making major changes to the website
+* WP Responsive Recent Post Slider/Carousel: Manages the "news" section on the CSaB homepage
+* WP Super Cache: In the off chance that CSaB goes viral, this helps keep the site up during increased traffic loads
+* WP-Optimize - Clean, Compress, Cache: General housekeeping utility for the site. Clears old data from the database, can slightly increase site performance
