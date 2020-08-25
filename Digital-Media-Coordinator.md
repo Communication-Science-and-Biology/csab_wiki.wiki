@@ -16,6 +16,10 @@ The website's back-end is managed via cPanel. To login, navigate to https://us51
 
 CSaB has a twitter account [@ICA_CSaB](https://twitter.com/ICA_CSaB). The current Digital Media Coordinator maintains the credentials for this account.
 
+## Slack
+
+CSaB uses Slack for messaging (icacsab.slack.com). To request Slack access, email info@commscience.org.
+
 ## GitHub
 
 CSaB maintains a GitHub organization https://github.com/Communication-Science-and-Biology. To be added, email info@commscience.org.
