@@ -53,7 +53,7 @@ The CSaB website uses the [Neve](https://themeisle.com/themes/neve/) theme for W
 Below is a brief list of the plugins and what they do:
 * Akismet Anti-Spam: As the name implies, this is an anti-spam plugin. It doesn't do too much right now given that comments are disabled, but if comments become enabled, Akismet is a GREAT tool.
 * Elementor: This is part of our WordPress theme. Without Elementor, the theme doesn't work
-* Google Analytics Dashboard for WP (GADWP): Shows basic website usage statistics. More details are available on [Google Analytics]*https://analytics.google.com/analytics/)
+* Google Analytics Dashboard for WP (GADWP): Shows basic website usage statistics. More details are available on [Google Analytics](https://analytics.google.com/analytics/)
 * iframe: Helps with some visual styling, makes it possible to embed things like Juputer Notebooks into a web-page
 * Jetpack by WordPress.com: All in one-plugin. Includes the most basic features you need to run a website safely, securely, and efficiently
 * Really Simple SSL: Manages the SSL certificate for the CSaB website
