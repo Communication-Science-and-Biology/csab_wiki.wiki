@@ -10,7 +10,7 @@ Our website is hosted using [Rochen](https://www.rochen.com/) and is donated by 
 
 The [CSaB website](https://commscience.org/) uses the [WordPress](https://WordPress.com/) CMS. To login, navigate to https://commscience.org/wp-admin and enter your credentials.
 
-The website's back-end is managed via cPanel. To login, navigate to https://us514.directrouter.com:2083/ and enter your credentials.
+The website's back-end is managed via cPanel. To login, navigate to https://us514.directrouter.com:2083/ and enter your credentials. If you get blocked, try: http://commscience.org/cpanel
 
 ## Social Media
 
