@@ -30,7 +30,7 @@ CSaB maintains a Gmail account icacsab@Gmail.com. This account has a few functio
 * Maintain daily backups of the CSaB WordPress database, which is managed by the WP Database Backup plugin (see Plugins Section, below) 
 * Receive social media updates and notifications
 
-The reason for this Gmail address is simple. Storage is large (currently 15GB for free) and we don't want to use up expensive (and comparatively smaller) storage on our web-host. Should you need to recover the Gmail account, the recovery address is gmailrecovery@commscience.org. You can access this from cPanel (see cPanel section, below).
+The reason for this Gmail address is simple. Storage is large (currently 15GB for free) and we don't want to use up expensive (and comparatively smaller) storage on our web-host. Should you need to recover the Gmail account, the recovery address is gmailrecovery@commscience.org. You can access this from cPanel (see cPanel section, below). Alternatively, you can use a recovery phone number, which is currently set to Prateekshit Pandey's cell phone.
 
 If you create a service that sends lots of data via email (e.g., a social media account, some sort of backup service), please use the CSaB Gmail account.
 
