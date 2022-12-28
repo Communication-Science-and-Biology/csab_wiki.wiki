@@ -8,7 +8,7 @@ The first thing you will need to do is log into ICA's ScholarOne paper managemen
 
 1. Make a copy of the icaxx_panels_and_scores Google Sheet (NB a template is saved as .xlsx on the [CSaB Archives page](https://commscience.org/archives/), should you need it)
 
-2. In ScholarOne, selection "Admin"
+2. In ScholarOne, select "Admin"
 
 3. On the left-hand side of the window, select "search"
 
