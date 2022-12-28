@@ -8,4 +8,5 @@
 
 ## Officer Handoff Documents
 * [[Digital-Media-Coordinator]]: This document provides information to help the Digital Media Coordinator keep track of the ICA CSaB online presence.
+* [[Vice Chair and Chair]]: This document provides information to help the Vice Chair and Chair with ICA Planning duties.
 
